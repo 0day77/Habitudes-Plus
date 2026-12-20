@@ -1,0 +1,6 @@
+{
+  "name": "Habitudes+",
+  "description": "A modern habit-tracking dashboard for building daily routines, tracking streaks, and visualizing consistency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
