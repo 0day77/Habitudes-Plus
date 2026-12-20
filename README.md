@@ -1,6 +1,8 @@
 # Habitudes+
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://0day77.github.io/Habitudes-Plus/)
+<p align="center">
+  <a href="https://0day77.github.io/Habitudes-Plus/">Live Demo ↗</a>
+</p>
 
 **Application web de suivi d'habitudes, de visualisation statistique et de gamification côté client.**
 
